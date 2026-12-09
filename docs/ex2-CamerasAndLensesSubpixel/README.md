@@ -1,3 +1,5 @@
+_Latest Page Update: 09-12-2026_
+
 # Exercise2 - Cameras, Lenses and temporal averaging 
 
 
