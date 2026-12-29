@@ -1,3 +1,5 @@
+_Latest Page Update: 29-12-2026_
+
 # Exercise2 - Cameras and Lenses
 
 
